@@ -473,7 +473,7 @@ extern "C" {
 // GPIO_PC4 - free, pcb mark "P9" (TRG)
 // GPIO_PD2 - CS/PWM, free
 // GPIO_PD7 - free [B1.4, ..], UART-TX/SPI-CLK LCD [B1.6], pcb mark "P7"
-#define DEV_SERVICES ( SERVICE_OTA \
+/* #define DEV_SERVICES ( SERVICE_OTA \
 		| SERVICE_OTA_EXT \
 		| SERVICE_PINCODE \
 		| SERVICE_BINDKEY \
@@ -486,6 +486,18 @@ extern "C" {
 		| SERVICE_TIME_ADJUST \
 		| SERVICE_TH_TRG \
 		| SERVICE_SCANTIM \
+		| SERVICE_MI_KEYS \
+) */
+#define DEV_SERVICES ( SERVICE_OTA \
+		| SERVICE_OTA_EXT \
+		| SERVICE_PINCODE \
+		| SERVICE_BINDKEY \
+		| SERVICE_HISTORY \
+		| SERVICE_SCREEN \
+		| SERVICE_LE_LR \
+		| SERVICE_THS \
+		| SERVICE_KEY \
+		| SERVICE_TIME_ADJUST \
 		| SERVICE_MI_KEYS \
 )
 
